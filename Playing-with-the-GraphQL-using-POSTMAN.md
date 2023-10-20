@@ -1,6 +1,6 @@
-# Here is a list of ways to use POSTMAN requests
+# How to use POSTMAN to consume the GraphQL endpoint
 
-## POSTMAN details
+## POSTMAN basic configuration details
 ```
 Method: POST
 URL: http://localhost:3000/graphql
